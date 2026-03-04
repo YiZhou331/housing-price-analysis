@@ -9,10 +9,10 @@ The project includes exploratory data analysis (EDA) and a machine learning regr
 
 ## Project Structure
 
-housing-price-analysis：
-  -housing_price_analysis.ipynb  # Main analysis notebook  
-  -US_House_Price.csv            # Dataset used for analysis  
-  -README.md                     # Project description  
+  housing-price-analysis：
+  - housing_price_analysis.ipynb  # Main analysis notebook  
+  - US_House_Price.csv            # Dataset used for analysis  
+  - README.md                     # Project description  
 
 
 ## Dataset
